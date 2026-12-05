@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Painel financeiro pessoal Trevos.">
+  <title>Trevos | Início</title>
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body class="min-h-screen bg-[#f2ecdc] p-0">
+    <div class="app-shell mx-auto flex overflow-hidden bg-[#f2ecdc]">
+      <aside class="sidebar flex w-[210px] shrink-0 flex-col bg-[#9aa27d] px-4 py-5 text-white">
+        <div class="mb-8 block no-underline sidebar-brand" aria-label="Trevos - página inicial">
+          <img src="./assets/icons/logo.png" alt="" class="logo mx-auto block">
+          <span class="mt-1 block text-[12px] tracking-wide text-white/80 text-center">
+            Sorte é planejar o próprio futuro.
+          </span>
+        </div>
+
+        <nav aria-label="Navegação principal" class="space-y-2">
+          <a href="#" class="nav-link nav-link-active">
+            <img src="./assets/icons/casa.png" alt="" class="nav-icon">
+            <span>Início</span>
+          </a>
+          <a href="#" class="nav-link">
+            <img src="./assets/icons/transacao.png" alt="" class="nav-icon">
+            <span>Transações</span>
+          </a>
+          <a href="#" class="nav-link">
+            <img src="./assets/icons/meta.png" alt="" class="nav-icon">
+            <span>Metas</span>
+          </a>
+        </nav>
+
+        <div class="mt-auto flex flex-row justify-around gap-2 border-t border-white/40 pt-4 md:flex-col md:justify-start md:gap-0">
+          <a href="#" class="nav-link">
+            <img src="./assets/icons/conta.png" alt="" class="nav-icon">
+            <span>Minha conta</span>
+          </a>
+          <a href="#" class="nav-link">
+            <img src="./assets/icons/sair.png" alt="" class="nav-icon">
+            <span>Sair</span>
+          </a>
+        </div>
+      </aside>
+
+      <main class="min-w-0 flex-1 px-5 py-5 sm:px-7 sm:py-6">
+        <header class="mb-7 flex flex-wrap items-center justify-between gap-4">
+          <div class="flex items-center gap-2">
+            <h1 class="text-xl font-semibold text-[#929b73]">Olá, Gabrielly!</h1>
+            <button class="icon-button" type="button" aria-label="Ocultar ou mostrar valores">
+              <img src="./assets/icons/olho.png" alt="" class="utility-icon">
+            </button>
+          </div>
+
+          <button class="date-button" type="button" aria-label="Selecionar mês">
+            <img src="./assets/icons/calendario.png" alt="" class="date-icon">
+            <span class="text-left text-[14px] leading-tight"><span class="block">Outubro</span><span class="block">2026</span></span>
+            <img src="./assets/icons/seta-baixo.png" alt="" class="nav-icon">
+          </button>
+        </header>
+
+        <section aria-label="Resumo do mês" class="mb-6 grid grid-cols-1 gap-4 sm:grid-cols-3">
+          <article class="summary-card">
+            <p class="text-[14px] text-white/85">Saldo do mês</p>
+            <p class="mt-1 text-[1.35rem] font-light tracking-wide">R$ 1.000,00</p>
+          </article>
+          <article class="summary-card">
+            <p class="text-[14px] text-white/85">Receitas</p>
+            <p class="mt-1 text-[1.35rem] font-light tracking-wide">R$ 3.000,00</p>
+          </article>
+          <article class="summary-card">
+            <p class="text-[14px] text-white/85">Despesas</p>
+            <p class="mt-1 text-[1.35rem] font-light tracking-wide">R$ 2.000,00</p>
+          </article>
+        </section>
+
+        <section class="dashboard-grid mb-6 grid grid-cols-1 gap-4 sm:grid-cols-3">
+          <article class="panel min-w-0 sm:col-span-2">
+            <h2 class="panel-title">Despesas por categoria</h2>
+            <div class="chart-wrap">
+              <div class="donut-chart" role="img" aria-label="Gráfico de despesas: Aluguel 800 reais, Alimentação 400 reais, Transporte 300 reais, Lazer 250 reais e Outros 250 reais.">
+                <div class="donut-hole"></div>
+              </div>
+            </div>
+            <ul class="legend-grid" aria-label="Legenda das categorias">
+              <li style="--dot-color: #c3a078;">
+                <div class="flex items-center gap-2 min-w-0">
+                  <span class="legend-dot"></span>
+                  <span class="truncate">Aluguel</span>
+                </div>
+                <strong>R$ 800,00</strong>
+              </li>
+              <li style="--dot-color: #8da66d;">
+                <div class="flex items-center gap-2 min-w-0">
+                  <span class="legend-dot"></span>
+                  <span class="truncate">Lazer</span>
+                </div>
+                <strong>R$ 250,00</strong>
+              </li>
+              <li style="--dot-color: #60744f;">
+                <div class="flex items-center gap-2 min-w-0">
+                  <span class="legend-dot"></span>
+                  <span class="truncate">Alimentação</span>
+                </div>
+                <strong>R$ 400,00</strong>
+              </li>
+              <li style="--dot-color: #72553d;">
+                <div class="flex items-center gap-2 min-w-0">
+                  <span class="legend-dot"></span>
+                  <span class="truncate">Outros</span>
+                </div>
+                <strong>R$ 250,00</strong>
+              </li>
+              <li style="--dot-color: #969a91;">
+                <div class="flex items-center gap-2 min-w-0">
+                  <span class="legend-dot"></span>
+                  <span class="truncate">Transporte</span>
+                </div>
+                <strong>R$ 300,00</strong>
+              </li>
+            </ul>
+          </article>
+
+          <article class="panel budget-panel">
+            <h2 class="panel-title">Orçamento mensal</h2>
+            <div class="budget-chart-wrap">
+              <div class="budget-gauge" role="img" aria-label="33 por cento do orçamento mensal restante">
+                <svg viewBox="0 0 200 175" class="budget-svg">
+                  <!-- Base do arco (33% restante - Verde claro) -->
+                  <circle
+                    cx="100"
+                    cy="95"
+                    r="78"
+                    fill="none"
+                    stroke="#b2ba94"
+                    stroke-width="14"
+                    stroke-dasharray="326.7 490.1"
+                    transform="rotate(150 100 95)"
+                  />
+                  <!-- Parte preenchida (67% gasto - Verde escuro) -->
+                  <circle
+                    cx="100"
+                    cy="95"
+                    r="78"
+                    fill="none"
+                    stroke="#8d9973"
+                    stroke-width="14"
+                    stroke-dasharray="218.9 490.1"
+                    transform="rotate(150 100 95)"
+                  />
+                </svg>
+                <div class="budget-gauge-text">
+                  <strong>33%</strong>
+                  <span>Orçamento restante</span>
+                </div>
+              </div>
+            </div>
+            <ul class="budget-list">
+              <li><div><span>Outros</span><strong>R$ 400,00</strong></div><span class="budget-track"><i style="width: 80%"></i></span></li>
+              <li><div><span>Lazer</span><strong>R$ 300,00</strong></div><span class="budget-track"><i style="width: 60%"></i></span></li>
+              <li><div><span>Alimentação</span><strong>R$ 200,00</strong></div><span class="budget-track"><i style="width: 40%"></i></span></li>
+              <li><div><span>Transporte</span><strong>R$ 100,00</strong></div><span class="budget-track"><i style="width: 20%"></i></span></li>
+              <li><div><span>Aluguel</span><strong>R$ 0,00</strong></div><span class="budget-track"><i style="width: 0%"></i></span></li>
+            </ul>
+          </article>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
